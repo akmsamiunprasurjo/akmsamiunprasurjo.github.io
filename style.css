@@ -201,7 +201,7 @@ section,footer{overflow-x:hidden;overflow-x:clip}
 @media(min-width:901px){.hero{min-height:max(640px,min(100vh,75vw))}}
 .testimonial-slider{padding:.5rem 0}
 .testimonial{border-radius:22px;border:1px solid rgba(255,152,0,.28);background:linear-gradient(160deg,rgba(30,30,42,.92),rgba(12,12,18,.92));box-shadow:0 10px 40px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06);padding:2.4rem 1rem 2rem}
-.testimonial::before{left:auto;right:1.4rem;top:.7rem;font:900 3.6rem/1 Georgia,serif;color:var(--o);opacity:.9}
+.testimonial::before{left:1.4rem;right:auto;top:.7rem;font:900 3.6rem/1 Georgia,serif;color:var(--o);opacity:.9}
 .testimonial::after{content:"";position:absolute;left:20%;right:20%;bottom:0;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--o),var(--p),transparent)}
 .testimonial img{box-shadow:0 0 0 3px #0c0c12,0 0 0 5px var(--o),0 0 28px rgba(255,152,0,.45)}
 .js .testimonial{opacity:.3;transform:scale(.92);transition:opacity .6s,transform .6s var(--e)}
